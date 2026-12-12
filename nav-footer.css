@@ -9,6 +9,28 @@
     --nf-bleu-clair: #74c0fc;
     --nf-encre: #0f172a;
     --nf-gris: #64748b;
+    --nf-police-texte: 'DM Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --nf-police-titre: 'Sora', 'DM Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ============================================================
+   TYPOGRAPHIE COMMUNE — identique sur toutes les pages
+   ============================================================ */
+body {
+    font-family: var(--nf-police-texte);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.nav-logo,
+.footer-logo,
+.badge,
+.badge-clair {
+    font-family: var(--nf-police-titre);
 }
 
 /* ----------------------------- NAVIGATION ----------------------------- */
@@ -29,7 +51,7 @@ nav.site-nav {
     border-bottom: 1px solid rgba(15, 23, 42, 0.08);
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
     z-index: 1000;
-    font-family: 'DM Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: var(--nf-police-texte);
 }
 
 .nav-logo {
@@ -136,7 +158,7 @@ footer.site-footer {
     background: linear-gradient(160deg, #0b1220 0%, #142a63 55%, #1e3a8a 100%);
     color: #cbd5e1;
     padding: 66px 40px 0;
-    font-family: 'DM Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: var(--nf-police-texte);
 }
 
 footer.site-footer li {

@@ -20,6 +20,15 @@ body {
     background: var(--fond);
 }
 
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Sora', 'DM Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
 .entete-admin {
     background: linear-gradient(135deg, var(--bleu-fonce), var(--bleu));
     color: #fff;

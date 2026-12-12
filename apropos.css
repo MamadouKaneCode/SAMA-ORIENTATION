@@ -205,8 +205,8 @@ p {
 .stat h3 {
     margin: 0 0 6px;
     font-size: clamp(2.2rem, 4vw, 3rem);
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    font-weight: 400;
+    font-family: var(--nf-police-titre, 'Sora', 'DM Sans', sans-serif);
+    font-weight: 700;
     color: var(--bleu-clair);
 }
 
@@ -246,7 +246,7 @@ p {
     font-weight: 700;
     line-height: 1;
     color: rgba(37, 99, 235, 0.14);
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-family: var(--nf-police-titre, 'Sora', 'DM Sans', sans-serif);
 }
 
 .etape-icone {
