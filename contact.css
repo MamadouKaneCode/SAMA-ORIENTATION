@@ -1,0 +1,585 @@
+:root {
+    --bleu: #2563eb;
+    --bleu-fonce: #1e3a8a;
+    --bleu-clair: rgb(116, 192, 252);
+    --encre: #0f172a;
+    --gris: #64748b;
+    --fond: #f8fafc;
+    --rouge: #dc2626;
+    --vert: #16a34a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--encre);
+    background: #fff;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 250px;
+    background-color: white;
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    height: 100px;
+    width: 100%;
+    padding: 0 20px;
+    box-shadow: 0 6px 20px rgba(3, 32, 220, 0.08);
+}
+
+.logo h1 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.navbar {
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 9px;
+    font-family: 'DM Sans', sans-serif;
+    box-shadow: 0 15px 35px rgba(3, 32, 220, 0.418);
+}
+
+nav ul {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 5px;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    color: blue;
+    background: #1a1a1a;
+    border: none;
+    cursor: pointer;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    padding: 0 15px;
+}
+
+nav a {
+    color: blue;
+    margin: 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    cursor: pointer;
+    color: blue;
+}
+
+.entete {
+    background: linear-gradient(135deg, var(--bleu-fonce), var(--bleu));
+    color: white;
+    text-align: center;
+    padding: 190px 20px 90px;
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 100px;
+    padding: 8px 22px;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.entete h1 {
+    font-size: 42px;
+    margin: 20px 0 10px;
+}
+
+.entete p {
+    font-size: 17px;
+    max-width: 620px;
+    margin: 0 auto;
+    opacity: 0.92;
+}
+
+.contenu {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px 20px;
+    display: grid;
+    grid-template-columns: 420px 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.coordonnees h2,
+.formulaire h2 {
+    font-size: 26px;
+    margin: 0 0 8px;
+}
+
+.sous-titre {
+    color: var(--gris);
+    margin: 0 0 26px;
+}
+
+.info {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.info-icone {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 14px;
+    background: rgba(37, 99, 235, 0.1);
+    color: var(--bleu);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.info h4 {
+    margin: 0 0 2px;
+    font-size: 15px;
+}
+
+.info p {
+    margin: 0;
+    color: var(--gris);
+    font-size: 14px;
+}
+
+.reseau {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.reseau a {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--fond);
+    border: 1px solid rgba(59, 130, 246, 0.25);
+    color: var(--bleu-fonce);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 17px;
+    transition: all 0.2s ease;
+}
+
+.reseau a:hover {
+    background: var(--bleu);
+    color: #fff;
+}
+
+.formulaire {
+    background: var(--fond);
+    border: 1px solid rgba(59, 130, 246, 0.18);
+    border-radius: 20px;
+    padding: 34px;
+}
+
+.champs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.champ {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.champ label {
+    font-size: 13.5px;
+    font-weight: 600;
+}
+
+.champ input,
+.champ select,
+.champ textarea {
+    font-family: inherit;
+    font-size: 14.5px;
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    border-radius: 10px;
+    padding: 12px 14px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    background: #fff;
+}
+
+.champ input:focus,
+.champ select:focus,
+.champ textarea:focus {
+    border-color: var(--bleu);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.champ.invalide input,
+.champ.invalide select,
+.champ.invalide textarea {
+    border-color: var(--rouge);
+}
+
+.erreur {
+    color: var(--rouge);
+    font-size: 12.5px;
+    min-height: 16px;
+}
+
+.bouton {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--bleu);
+    color: #fff;
+    font-weight: 700;
+    font-size: 15px;
+    font-family: inherit;
+    border: none;
+    border-radius: 100px;
+    padding: 14px 30px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.bouton:hover {
+    background: var(--bleu-fonce);
+    transform: translateY(-2px);
+}
+
+.succes {
+    background: rgba(22, 163, 74, 0.12);
+    border: 1px solid rgba(22, 163, 74, 0.4);
+    color: var(--vert);
+    padding: 14px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    margin-top: 16px;
+}
+
+.erreur-globale {
+    background: rgba(220, 38, 38, 0.1);
+    border: 1px solid rgba(220, 38, 38, 0.4);
+    color: var(--rouge);
+    padding: 14px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    margin-top: 16px;
+}
+
+.champ-honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.faq {
+    max-width: 780px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.faq h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 24px;
+}
+
+.faq details {
+    border: 1px solid rgba(59, 130, 246, 0.25);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    background: var(--fond);
+    overflow: hidden;
+}
+
+.faq summary {
+    cursor: pointer;
+    font-weight: 600;
+    padding: 16px 20px;
+    list-style: none;
+    position: relative;
+    padding-right: 44px;
+}
+
+.faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq summary::after {
+    content: '+';
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--bleu);
+    font-size: 22px;
+}
+
+.faq details[open] summary::after {
+    content: '−';
+}
+
+.faq details p {
+    margin: 0;
+    padding: 0 20px 18px;
+    color: var(--gris);
+    font-size: 14.5px;
+    line-height: 1.6;
+}
+
+footer {
+    background: linear-gradient(to right, #0f172a, #1e3a8a);
+    color: white;
+    padding: 40px 20px;
+}
+
+footer li {
+    background: linear-gradient(to right, #0f172a, #1e3a8a);
+    color: white;
+}
+
+footer ol {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 200px;
+}
+
+.fin {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+@media (max-width: 1024px) {
+    nav {
+        gap: 80px;
+    }
+
+    .contenu {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 800px) {
+    nav {
+        gap: 10px;
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+        position: static;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+    }
+
+    .entete {
+        padding: 60px 20px;
+    }
+
+    .entete h1 {
+        font-size: 30px;
+    }
+
+    .champs {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        gap: 40px;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE COMPLET — contact
+   ============================================================ */
+
+/* Très grands écrans */
+@media (min-width: 1440px) {
+    .contenu {
+        max-width: 1240px;
+        grid-template-columns: 460px 1fr;
+    }
+
+    .faq {
+        max-width: 900px;
+    }
+}
+
+/* Petits ordinateurs */
+@media (max-width: 1100px) {
+    .contenu {
+        grid-template-columns: 360px 1fr;
+        gap: 36px;
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+}
+
+/* Tablettes */
+@media (max-width: 1024px) {
+    .contenu {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .coordonnees {
+        max-width: 620px;
+    }
+}
+
+@media (max-width: 800px) {
+    .formulaire {
+        padding: 26px;
+    }
+}
+
+/* Mobiles */
+@media (max-width: 600px) {
+    .entete {
+        padding: 88px 16px 52px;
+    }
+
+    .badge {
+        padding: 7px 16px;
+        font-size: 11.5px;
+        letter-spacing: 2px;
+    }
+
+    .entete h1 {
+        font-size: 29px;
+    }
+
+    .entete p {
+        font-size: 16px;
+    }
+
+    .contenu {
+        padding: 30px 16px 10px;
+        gap: 26px;
+    }
+
+    .coordonnees h2,
+    .formulaire h2 {
+        font-size: 23px;
+    }
+
+    .formulaire {
+        padding: 20px 16px;
+        border-radius: 16px;
+    }
+
+    .champs {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .champ input,
+    .champ select,
+    .champ textarea {
+        font-size: 16px;
+    }
+
+    .bouton {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .reseau {
+        flex-wrap: wrap;
+    }
+
+    .faq {
+        margin: 40px auto;
+        padding: 0 16px;
+    }
+
+    .faq h2 {
+        font-size: 24px;
+    }
+
+    .faq summary {
+        padding: 14px 44px 14px 16px;
+    }
+
+    .faq details p {
+        padding: 0 16px 16px;
+    }
+}
+
+/* Très petits mobiles */
+@media (max-width: 380px) {
+    .entete h1 {
+        font-size: 25px;
+    }
+
+    .info {
+        gap: 12px;
+    }
+
+    .info-icone {
+        width: 42px;
+        height: 42px;
+        font-size: 16px;
+    }
+
+    .formulaire {
+        padding: 16px 12px;
+    }
+
+    .faq h2 {
+        font-size: 22px;
+    }
+}
+
+/* Garde-fous anti-débordement */
+.contenu > *,
+.coordonnees,
+.formulaire {
+    min-width: 0;
+}
+
+.formulaire input,
+.formulaire select,
+.formulaire textarea {
+    width: 100%;
+    max-width: 100%;
+}
+
+.info p,
+.info h4 {
+    overflow-wrap: anywhere;
+}

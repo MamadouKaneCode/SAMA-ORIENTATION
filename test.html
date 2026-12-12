@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test d'Orientation - SAMA ORIENTATION</title>
+    <link rel="stylesheet" href="test.css">
+    <link rel="stylesheet" href="nav-footer.css">
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('theme') === 'dark') {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) { }
+        })();
+    </script>
+</head>
+
+<body>
+    <nav class="site-nav">
+        <a href="acceuil.html" class="nav-logo">
+            <i class="fa-regular fa-compass"></i>
+            <span>SAMA <strong>ORIENTATION</strong></span>
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="nav-burger" aria-label="Ouvrir le menu"><i class="fa-solid fa-bars"></i></label>
+        <ul class="nav-liens">
+            <li><a href="acceuil.html">Accueil</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="filiere.html">Filières</a></li>
+            <li><a href="ressources.html">Ressources</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="test.html" class="nav-cta" aria-current="page">Faire le test</a></li>
+        </ul>
+        <button type="button" class="theme-toggle" aria-label="Activer le mode sombre" title="Mode sombre" aria-pressed="false">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+        </button>
+    </nav>
+
+    <header class="entete">
+        <span class="badge">TEST D'ORIENTATION</span>
+        <h1>Trouvez les filières qui vous correspondent</h1>
+        <p>Répondez à ces quelques questions : votre série, vos notes et votre mention au bac. Nos recommandations se basent sur votre profil.</p>
+    </header>
+
+    <section class="conteneur-test">
+        <div class="progression" id="progression">
+            <div class="etape-prog active" data-prog="1"><span>1</span>Série</div>
+            <div class="etape-prog" data-prog="2"><span>2</span>Notes littéraires</div>
+            <div class="etape-prog" data-prog="3"><span>3</span>Notes scientifiques</div>
+            <div class="etape-prog" data-prog="4"><span>4</span>Mention & domaines</div>
+        </div>
+
+        <form id="formTest" novalidate>
+            <div class="etape active" data-etape="1">
+                <h2>Votre série au baccalauréat</h2>
+                <p class="sous-titre">Choisissez la série dans laquelle vous avez obtenu votre bac.</p>
+                <div class="grille-series" id="grilleSeries"></div>
+                <small class="erreur" data-erreur="serie"></small>
+            </div>
+
+            <div class="etape" data-etape="2">
+                <h2>Vos notes en matières littéraires</h2>
+                <p class="sous-titre">Renseignez vos moyennes approximatives (sur 20) en classe de terminale.</p>
+                <div id="notesLitteraires"></div>
+            </div>
+
+            <div class="etape" data-etape="3" id="etapeSciences">
+                <h2>Vos notes en matières scientifiques</h2>
+                <p class="sous-titre">Renseignez vos moyennes approximatives (sur 20) en classe de terminale.</p>
+                <div id="notesScientifiques"></div>
+            </div>
+
+            <div class="etape" data-etape="4">
+                <h2>Mention et préférences</h2>
+                <p class="sous-titre">Ces informations affinent votre profil de recommandation.</p>
+                <div class="champ">
+                    <label for="mention">Mention obtenue au bac</label>
+                    <select id="mention"></select>
+                    <small class="erreur" data-erreur="mention"></small>
+                </div>
+                <div class="champ">
+                    <label for="domainePref">Domaine préféré</label>
+                    <select id="domainePref"></select>
+                    <small class="erreur" data-erreur="domainePref"></small>
+                </div>
+            </div>
+
+            <div class="navigation">
+                <button type="button" class="bouton secondaire" id="boutonPrecedent" hidden>Précédent</button>
+                <button type="button" class="bouton" id="boutonSuivant">Continuer <i class="fa-solid fa-arrow-right"></i></button>
+                <button type="submit" class="bouton" id="boutonResultats" hidden>Voir mes résultats <i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+        </form>
+
+        <div class="resultats" id="resultats" hidden>
+            <div class="resultats-entete">
+                <span class="badge-clair">VOS RECOMMANDATIONS</span>
+                <h2 id="recapProfil"></h2>
+                <p class="sous-titre">Filières classées selon leur compatibilité avec votre profil.</p>
+            </div>
+            <div id="listeResultats"></div>
+            <button type="button" class="bouton secondaire" id="refaireTest"><i class="fa-solid fa-rotate-left"></i> Refaire le test</button>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grille">
+            <div class="footer-marque">
+                <a href="acceuil.html" class="footer-logo">
+                    <i class="fa-regular fa-compass"></i> SAMA ORIENTATION
+                </a>
+                <p>Votre guide pour trouver la voie professionnelle qui vous correspond.</p>
+                <div class="footer-reseaux">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-colonne">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="acceuil.html">Accueil</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                    <li><a href="filiere.html">Filières</a></li>
+                    <li><a href="test.html">Test d'orientation</a></li>
+                    <li><a href="ressources.html">Ressources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-colonne">
+                <h3>Ressources</h3>
+                <ul>
+                    <li><a href="ressources.html">Plateforme Campusen</a></li>
+                    <li><a href="ressources.html">Système LMD</a></li>
+                    <li><a href="ressources.html">Fiches filières</a></li>
+                    <li><a href="test.html">Test d'orientation</a></li>
+                </ul>
+            </div>
+            <div class="footer-colonne footer-contact">
+                <h3>Contact</h3>
+                <ul>
+                    <li><i class="fa-regular fa-envelope"></i> contact@sama-orientation.sn</li>
+                    <li><i class="fa-solid fa-phone"></i> +221 33 000 00 00</li>
+                    <li><i class="fa-solid fa-location-dot"></i> Sénégal, Dakar</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bas">
+            <p>© 2026 Sama Orientation. Tous droits réservés.</p>
+            <p class="footer-liens"><a href="#">Confidentialité</a> &middot; <a href="#">Conditions</a></p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="test.js"></script>
+    <script src="theme.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - SAMA ORIENTATION</title>
+    <link rel="stylesheet" href="acceuil.css">
+    <link rel="stylesheet" href="nav-footer.css">
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('theme') === 'dark') {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) { }
+        })();
+    </script>
+</head>
+
+<body>
+    <nav class="site-nav">
+        <a href="acceuil.html" class="nav-logo">
+            <i class="fa-regular fa-compass"></i>
+            <span>SAMA <strong>ORIENTATION</strong></span>
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="nav-burger" aria-label="Ouvrir le menu"><i class="fa-solid fa-bars"></i></label>
+        <ul class="nav-liens">
+            <li><a href="acceuil.html" aria-current="page">Accueil</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="filiere.html">Filières</a></li>
+            <li><a href="ressources.html">Ressources</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="test.html" class="nav-cta">Faire le test</a></li>
+        </ul>
+        <button type="button" class="theme-toggle" aria-label="Activer le mode sombre" title="Mode sombre" aria-pressed="false">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+        </button>
+    </nav>
+
+    <header class="entete">
+        <span class="badge">PLATEFORME D'ORIENTATION</span>
+        <h1>Trouvez votre voie<br>professionnelle</h1>
+        <p>Un accompagnement personnalisé pour construire votre avenir et choisir la carrière qui vous ressemble.</p>
+        <div class="ctas">
+            <a href="test.html" class="bouton primaire">Commencer le test <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="ressources.html" class="bouton secondaire">Explorer les ressources</a>
+        </div>
+        <div class="series">
+            <span class="serie">L1a · L1b · L'1 · L2</span>
+            <span class="serie">S1 à S5</span>
+            <span class="serie">T1 · T2 · STIDD</span>
+            <span class="serie">F6 · STEG · LA</span>
+        </div>
+    </header>
+
+    <section class="section forces">
+        <div class="titre-section">
+            <span class="badge-clair">NOS OUTILS</span>
+            <h2>Comment nous vous aidons</h2>
+            <p>Des outils et des ressources pour vous guider dans vos choix d'orientation.</p>
+        </div>
+        <div class="grille">
+            <article class="carte">
+                <div class="carte-icone"><i class="fa-solid fa-bullseye"></i></div>
+                <h3>Test d'orientation personnalisé</h3>
+                <p>Découvrez les filières qui correspondent à votre profil grâce à notre test interactif basé sur votre série et vos notes.</p>
+            </article>
+            <article class="carte">
+                <div class="carte-icone"><i class="fa-solid fa-book-open"></i></div>
+                <h3>Explorer les domaines</h3>
+                <p>Parcourez les différents secteurs d'activité et métiers pour trouver votre voie.</p>
+            </article>
+            <article class="carte">
+                <div class="carte-icone"><i class="fa-solid fa-users"></i></div>
+                <h3>Conseils d'expert</h3>
+                <p>Bénéficiez de ressources et de conseils de professionnels de l'orientation scolaire.</p>
+            </article>
+            <article class="carte">
+                <div class="carte-icone"><i class="fa-solid fa-arrow-trend-up"></i></div>
+                <h3>Perspectives d'avenir</h3>
+                <p>Ayez une vision claire des métiers d'avenir et des tendances du marché de l'emploi.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="bande-stats">
+        <div class="bande-stats-piste">
+            <div class="stat" data-compte="12" data-suffixe="+">
+                <h3>0</h3>
+                <p>Domaines d'activité</p>
+            </div>
+            <div class="stat" data-compte="200" data-suffixe="+">
+                <h3>0</h3>
+                <p>Métiers référencés</p>
+            </div>
+            <div class="stat" data-compte="10" data-suffixe="K+">
+                <h3>0</h3>
+                <p>Utilisateurs accompagnés</p>
+            </div>
+            <div class="stat" data-compte="99" data-suffixe="%">
+                <h3>0</h3>
+                <p>Taux de satisfaction</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section avenir">
+        <div class="avenir-texte">
+            <span class="badge-clair">FAITES LE TEST</span>
+            <h2>Prêt à découvrir votre avenir ?</h2>
+            <p>Commencez dès maintenant votre test d'orientation et explorez les possibilités qui s'offrent à vous.</p>
+            <a href="test.html" class="bouton primaire">Commencer le test <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="avenir-image">
+            <img src="mediaprojet/image.png" alt="Étudiants découvrant leur orientation">
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grille">
+            <div class="footer-marque">
+                <a href="acceuil.html" class="footer-logo">
+                    <i class="fa-regular fa-compass"></i> SAMA ORIENTATION
+                </a>
+                <p>Votre guide pour trouver la voie professionnelle qui vous correspond.</p>
+                <div class="footer-reseaux">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-colonne">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="acceuil.html">Accueil</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                    <li><a href="filiere.html">Filières</a></li>
+                    <li><a href="test.html">Test d'orientation</a></li>
+                    <li><a href="ressources.html">Ressources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-colonne">
+                <h3>Ressources</h3>
+                <ul>
+                    <li><a href="ressources.html">Plateforme Campusen</a></li>
+                    <li><a href="ressources.html">Système LMD</a></li>
+                    <li><a href="ressources.html">Fiches filières</a></li>
+                    <li><a href="test.html">Test d'orientation</a></li>
+                </ul>
+            </div>
+            <div class="footer-colonne footer-contact">
+                <h3>Contact</h3>
+                <ul>
+                    <li><i class="fa-regular fa-envelope"></i> contact@sama-orientation.sn</li>
+                    <li><i class="fa-solid fa-phone"></i> +221 33 000 00 00</li>
+                    <li><i class="fa-solid fa-location-dot"></i> Sénégal, Dakar</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bas">
+            <p>© 2026 Sama Orientation. Tous droits réservés.</p>
+            <p class="footer-liens"><a href="#">Confidentialité</a> &middot; <a href="#">Conditions</a></p>
+        </div>
+    </footer>
+
+    <script src="acceuil.js"></script>
+    <script src="theme.js"></script>
+</body>
+
+</html>

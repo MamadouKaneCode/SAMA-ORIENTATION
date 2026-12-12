@@ -1,0 +1,501 @@
+:root {
+    --bleu: #2563eb;
+    --bleu-fonce: #1e3a8a;
+    --encre: #0f172a;
+    --gris: #64748b;
+    --fond: #f8fafc;
+    --rouge: #dc2626;
+    --vert: #16a34a;
+    --orange: #ea580c;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--encre);
+    background: var(--fond);
+}
+
+.entete-admin {
+    background: linear-gradient(135deg, var(--bleu-fonce), var(--bleu));
+    color: #fff;
+    padding: 28px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.entete-admin h1 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.entete-admin .info-admin {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 14px;
+}
+
+.bouton {
+    background: #fff;
+    color: var(--bleu-fonce);
+    font-weight: 700;
+    font-size: 14px;
+    font-family: inherit;
+    border: none;
+    border-radius: 100px;
+    padding: 10px 22px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.bouton:hover {
+    transform: translateY(-2px);
+}
+
+.bouton-primaire {
+    background: var(--bleu);
+    color: #fff;
+}
+
+.bouton-primaire:hover {
+    background: var(--bleu-fonce);
+}
+
+.conteneur {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.ecran {
+    display: none;
+}
+
+.ecran.actif {
+    display: block;
+}
+
+/* Connexion */
+.boite-connexion {
+    max-width: 420px;
+    margin: 70px auto;
+    background: #fff;
+    border: 1px solid rgba(59, 130, 246, 0.18);
+    border-radius: 20px;
+    padding: 34px;
+    box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
+}
+
+.boite-connexion h2 {
+    margin: 0 0 6px;
+}
+
+.boite-connexion p.sous-titre {
+    color: var(--gris);
+    font-size: 14px;
+    margin: 0 0 22px;
+}
+
+.champ {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.champ label {
+    font-size: 13.5px;
+    font-weight: 600;
+}
+
+.champ input {
+    font-family: inherit;
+    font-size: 14.5px;
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    border-radius: 10px;
+    padding: 12px 14px;
+    outline: none;
+}
+
+.champ input:focus {
+    border-color: var(--bleu);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.alerte {
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.alerte.erreur {
+    background: rgba(220, 38, 38, 0.1);
+    border: 1px solid rgba(220, 38, 38, 0.35);
+    color: var(--rouge);
+}
+
+/* Tableau de bord */
+.grille-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+    margin-bottom: 34px;
+}
+
+.carte-stat {
+    background: #fff;
+    border: 1px solid rgba(59, 130, 246, 0.18);
+    border-radius: 16px;
+    padding: 22px;
+}
+
+.carte-stat h3 {
+    margin: 0;
+    font-size: 30px;
+    color: var(--bleu-fonce);
+}
+
+.carte-stat p {
+    margin: 6px 0 0;
+    color: var(--gris);
+    font-size: 14px;
+}
+
+.section-admin {
+    background: #fff;
+    border: 1px solid rgba(59, 130, 246, 0.18);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 26px;
+}
+
+.section-admin h2 {
+    margin: 0 0 16px;
+    font-size: 19px;
+}
+
+.tableau {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.tableau th,
+.tableau td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+    vertical-align: top;
+}
+
+.tableau th {
+    color: var(--gris);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.puce {
+    display: inline-block;
+    background: rgba(37, 99, 235, 0.1);
+    color: var(--bleu-fonce);
+    border-radius: 100px;
+    padding: 3px 10px;
+    font-size: 12px;
+    margin: 2px 3px 2px 0;
+}
+
+.message-carte {
+    border: 1px solid rgba(59, 130, 246, 0.18);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.message-carte .meta {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: var(--gris);
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.message-carte .meta strong {
+    color: var(--encre);
+}
+
+.message-carte p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.55;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.vide {
+    color: var(--gris);
+    font-size: 14px;
+    margin: 0;
+}
+
+.barre-serie {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.barre-serie .nom {
+    width: 70px;
+    flex-shrink: 0;
+    font-weight: 600;
+}
+
+.barre-serie .piste {
+    flex: 1;
+    height: 8px;
+    background: rgba(15, 23, 42, 0.08);
+    border-radius: 100px;
+    overflow: hidden;
+}
+
+.barre-serie .piste span {
+    display: block;
+    height: 100%;
+    background: var(--bleu);
+    border-radius: 100px;
+}
+
+.barre-serie .valeur {
+    width: 40px;
+    text-align: right;
+    color: var(--gris);
+}
+
+@media (max-width: 700px) {
+    .tableau {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+/* ============================================================
+   RESPONSIVE COMPLET — administration
+   ============================================================ */
+
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+}
+
+img,
+svg,
+video,
+canvas {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Très grands écrans */
+@media (min-width: 1440px) {
+    .conteneur {
+        max-width: 1280px;
+    }
+}
+
+/* Tablettes */
+@media (max-width: 900px) {
+    .entete-admin {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 22px 20px;
+    }
+
+    .entete-admin h1 {
+        font-size: 20px;
+        line-height: 1.35;
+    }
+
+    .info-admin {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 700px) {
+    .conteneur {
+        padding: 20px 14px;
+    }
+
+    .boite-connexion {
+        margin: 28px auto;
+        padding: 24px 18px;
+        border-radius: 16px;
+    }
+
+    .entete-admin {
+        padding: 20px 16px;
+    }
+
+    .entete-admin h1 {
+        font-size: 18px;
+    }
+
+    .info-admin {
+        font-size: 13px;
+    }
+
+    .section-admin {
+        padding: 18px 14px;
+        border-radius: 14px;
+    }
+
+    .grille-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .carte-stat {
+        padding: 16px;
+    }
+
+    .carte-stat h3 {
+        font-size: 24px;
+    }
+
+    .tableau {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .tableau th,
+    .tableau td {
+        padding: 9px 10px;
+        font-size: 13px;
+    }
+
+    .barre-serie .nom {
+        width: 56px;
+    }
+
+    .message-carte .meta {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .champ input {
+        font-size: 16px;
+    }
+}
+
+/* Mobiles */
+@media (max-width: 480px) {
+    .entete-admin {
+        padding: 18px 14px;
+    }
+
+    .info-admin {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .info-admin .bouton {
+        width: 100%;
+    }
+
+    .grille-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .boite-connexion {
+        padding: 20px 14px;
+    }
+
+    .boite-connexion h2 {
+        font-size: 20px;
+    }
+
+    .section-admin h2 {
+        font-size: 17px;
+    }
+
+    .barre-serie {
+        flex-wrap: wrap;
+    }
+
+    .barre-serie .piste {
+        flex: 1 1 100%;
+        order: 3;
+    }
+
+    .barre-serie .valeur {
+        width: auto;
+    }
+}
+
+/* Téléphones en orientation paysage */
+@media (max-height: 520px) and (orientation: landscape) {
+    .boite-connexion {
+        margin: 14px auto;
+    }
+}
+
+/* Accessibilité : mouvement réduit */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Impression */
+@media print {
+    .entete-admin,
+    .bouton,
+    .alerte {
+        display: none !important;
+    }
+
+    body {
+        overflow: visible;
+        background: #fff;
+        color: #000;
+    }
+
+    .section-admin {
+        break-inside: avoid;
+        border: none;
+        padding: 0 0 16px;
+    }
+
+    .tableau {
+        white-space: normal;
+    }
+}

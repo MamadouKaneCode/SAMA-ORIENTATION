@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ressources - SAMA ORIENTATION</title>
+    <link rel="stylesheet" href="ressources.css">
+    <link rel="stylesheet" href="nav-footer.css">
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('theme') === 'dark') {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) { }
+        })();
+    </script>
+</head>
+
+<body>
+    <nav class="site-nav">
+        <a href="acceuil.html" class="nav-logo">
+            <i class="fa-regular fa-compass"></i>
+            <span>SAMA <strong>ORIENTATION</strong></span>
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="nav-burger" aria-label="Ouvrir le menu"><i class="fa-solid fa-bars"></i></label>
+        <ul class="nav-liens">
+            <li><a href="acceuil.html">Accueil</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="filiere.html">Filières</a></li>
+            <li><a href="ressources.html" aria-current="page">Ressources</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="test.html" class="nav-cta">Faire le test</a></li>
+        </ul>
+        <button type="button" class="theme-toggle" aria-label="Activer le mode sombre" title="Mode sombre" aria-pressed="false">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+        </button>
+    </nav>
+
+    <header class="entete">
+        <span class="badge">RESSOURCES</span>
+        <h1>Guides, fiches et conseils <br>pour bien s'orienter</h1>
+        <p>Des informations vérifiées sur le système LMD, la procédure d'orientation (Campusen) et les filières. Cliquez
+            sur une ressource pour ouvrir le contenu complet.</p>
+    </header>
+
+    <section class="recherche" id="recherche">
+        <div class="barre">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="champRecherche" placeholder="Rechercher une ressource (ex : LMD, médecine, STEG...)" autocomplete="off">
+        </div>
+        <div class="filtres" id="filtres">
+            <button class="filtre actif" data-categorie="tous">Tous</button>
+            <button class="filtre" data-categorie="guides">Guides</button>
+            <button class="filtre" data-categorie="fiches">Fiches filières</button>
+            <button class="filtre" data-categorie="conseils">Conseils</button>
+            <button class="filtre" data-categorie="parcours">Parcours d'admission</button>
+        </div>
+    </section>
+
+    <section class="grille" id="grille">
+        <article class="carte" data-categorie="guides">
+            <div class="carte-icone"><i class="fa-solid fa-computer-mouse"></i></div>
+            <span class="etiquette">Guides</span>
+            <h3>Campusen : comment s'orienter après le bac (2026)</h3>
+            <p>Le guide officiel pas à pas : plateforme, calendrier, les 18+18 choix, universités et ISEP, droits d'inscription.</p>
+            <div class="contenu-ressource">
+                <p>Au Sénégal, l'orientation des nouveaux bacheliers vers les établissements publics d'enseignement
+                    supérieur se fait <strong>exclusivement sur la plateforme officielle</strong> du ministère de
+                    l'Enseignement supérieur, de la Recherche et de l'Innovation (MESRI) : <strong>orientation.campusen.sn</strong>.</p>
+
+                <h4>Le calendrier (session 2026)</h4>
+                <ul>
+                    <li>Ouverture de la plateforme : lundi 17 août 2026.</li>
+                    <li>Clôture des demandes : dimanche 13 septembre 2026 à 23h59 (délai de rigueur, aucune dérogation).</li>
+                    <li>Placement des bacheliers : à partir du 28 septembre 2026.</li>
+                    <li>Concernés : les bacheliers admis à la session normale 2026.</li>
+                </ul>
+
+                <h4>Les deux dossiers de vœux</h4>
+                <ul>
+                    <li>Dossier « Universités publiques » : jusqu'à <strong>18 choix</strong> répartis dans les 10 universités publiques.</li>
+                    <li>Dossier « ISEP » : jusqu'à <strong>18 choix</strong>, avec un maximum de 3 choix par institut.</li>
+                </ul>
+
+                <h4>Les 10 universités publiques</h4>
+                <p>UCAD (Dakar), UGB (Saint-Louis), UASZ (Ziguinchor), UIDT (Thiès), UADB (Bambey), UN-CHK (université numérique), USSEIN (Sine Saloum), UAM (Dakar), USO (Sénégal oriental), USNM (Matam).</p>
+
+                <h4>Les 6 ISEP</h4>
+                <p>Thiès, Diamniadio, Bignona, Matam, Richard-Toll et Mbacké. Un ISEP délivre des formations professionnelles courtes (Licence professionnelle) en alternance avec le monde de l'entreprise.</p>
+
+                <h4>Ce qu'il faut faire</h4>
+                <ul>
+                    <li>Créer son compte personnel avec l'année du bac, le numéro de table et la date de naissance.</li>
+                    <li>Choisir uniquement des filières <strong>compatibles avec sa série</strong> : la plateforme ne les affiche pas toutes.</li>
+                    <li>Classer ses vœux par <strong>ordre de préférence</strong> puis valider (seuls les vœux classés comptent).</li>
+                    <li>Après le placement : consulter son compte, accepter la proposition et payer les droits avant la date limite.</li>
+                </ul>
+
+                <div class="encadre">
+                    <strong>À savoir :</strong> les droits d'inscription sont de <strong>25 000 FCFA par an</strong> (session 2026),
+                    payables en une fois auprès des opérateurs agréés (Orange Money, Wave, Intouch). Un bachelier qui ne paie
+                    pas dans le délai notifié perd son orientation.
+                </div>
+
+                <h4>Règles d'or</h4>
+                <ul>
+                    <li>Le recours à un intermédiaire, une association ou un « coach » est <strong>formellement interdit</strong> et expose à l'annulation du dossier.</li>
+                    <li>Ne jamais communiquer son login (INE), son mot de passe, son numéro de table ni son année de bac.</li>
+                    <li>Les écoles et instituts qui recrutent par <strong>concours, test ou entretien</strong> gardent leurs propres procédures : elles ne passent pas toutes par Campusen.</li>
+                </ul>
+
+                <h4>En cas de question</h4>
+                <p>Consultez orientation.campusen.sn, les sites officiels campusen.sn et mesrisenegal.sn, ou contactez l'assistance au 33 829 00 13.</p>
+            </div>
+            <button type="button" class="lien">Lire le guide <i class="fa-solid fa-arrow-right"></i></button>
+        </article>
+
+        <article class="carte" data-categorie="guides">
+            <div class="carte-icone"><i class="fa-solid fa-compass-drafting"></i></div>
+            <span class="etiquette">Guides</span>
+            <h3>Comprendre le système LMD</h3>
+            <p>Licence, Master, Doctorat : les diplômes, les semestres et les crédits, les règles de validation et de passage.</p>
+            <div class="contenu-ressource">
+                <p>Le LMD (Licence - Master - Doctorat) organise les études supérieures en trois diplômes nationaux. Au
+                    Sénégal, il a été institué par la <strong>loi n° 2011-05 du 30 mars 2011</strong>, précisée par les
+                    décrets n° 2012-1114 (licence), 2012-1115 (master) et 2012-1116 (doctorat) du 12 octobre 2012.</p>
+
+                <h4>Les trois diplômes</h4>
+                <ul>
+                    <li><strong>Licence</strong> (BAC+3) : 6 semestres de 30 crédits = <strong>180 crédits</strong>. L1 = semestres 1-2, L2 = semestres 3-4, L3 = semestres 5-6.</li>
+                    <li><strong>Master</strong> (BAC+5) : 4 semestres = <strong>120 crédits</strong> après la licence (30 crédits après 30 crédits : M1 et M2).</li>
+                    <li><strong>Doctorat</strong> (BAC+8) : <strong>180 crédits</strong> après le master.</li>
+                </ul>
+                <p>Certaines filières ne suivent pas exactement ce schéma (médecine ≈ 7 ans, certaines écoles d'ingénieurs).</p>
+
+                <h4>Crédits, semestres et UE</h4>
+                <ul>
+                    <li><strong>1 crédit = 20 heures de travail</strong> de l'étudiant (enseignement + travail personnel).</li>
+                    <li>L'unité de validation est le <strong>semestre</strong>, pas l'année : chaque semestre vaut 30 crédits.</li>
+                    <li>L'<strong>UE</strong> (unité d'enseignement) est la brique de formation : elle porte un coefficient et des crédits.</li>
+                    <li>L'<strong>EC</strong> (élément constitutif) est une composante de l'UE (au plus 3 par UE). Ce sont les UE qui donnent des crédits, pas les EC.</li>
+                </ul>
+
+                <h4>Validation et mentions</h4>
+                <ul>
+                    <li>Une UE est validée si la note est <strong>≥ 10/20</strong> ; une UE validée est <strong>définitivement acquise</strong> (capitalisable et transférable).</li>
+                    <li>Un semestre est validé si toutes ses UE sont validées, <strong>ou par compensation</strong> entre ses UE (moyenne pondérée ≥ 10).</li>
+                    <li>Mentions de licence : Passable (10-12), Assez-bien (12-14), Bien (14-16), Très bien (≥ 16).</li>
+                </ul>
+
+                <h4>Passage d'une année à l'autre</h4>
+                <ul>
+                    <li>Passage de plein droit en L2 : avoir validé les 2 semestres de L1 (60 crédits).</li>
+                    <li>Passage conditionnel : avoir capitalisé au moins <strong>70 % des crédits</strong> (≥ 42 sur 60).</li>
+                    <li>Règle identique entre L2 et L3, et entre M1 et M2.</li>
+                    <li>Maximum <strong>2 inscriptions administratives par année d'étude</strong> dans le cursus de licence ; une 3e inscription dérogatoire n'est possible qu'en L3.</li>
+                </ul>
+
+                <div class="encadre">
+                    <strong>À retenir :</strong> ce qui est validé ne se reperd jamais (capitalisation) et les crédits
+                    vous suivent même si vous changez d'établissement dans la même formation.
+                </div>
+            </div>
+            <button type="button" class="lien">Lire le guide <i class="fa-solid fa-arrow-right"></i></button>
+        </article>
+
+        <article class="carte" data-categorie="fiches">
+            <div class="carte-icone"><i class="fa-solid fa-stethoscope"></i></div>
+            <span class="etiquette">Fiches filières</span>
+            <h3>Médecine & Sciences de la santé</h3>
+            <p>Les conditions d'accès (S1/S2), la durée des études, les filières santé et les débouchés.</p>
+            <div class="contenu-ressource">
+                <p>Les filières de santé (médecine, pharmacie, odontologie, sciences infirmières, sages-femmes) sont les
+                    plus demandées au Sénégal. Elles sont <strong>très sélectives</strong> : seuls les bacheliers les mieux
+                    classés obtiennent une place.</p>
+
+                <h4>Séries compatibles</h4>
+                <ul>
+                    <li><strong>Médecine, Pharmacie, Odontologie</strong> : essentiellement séries <strong>S1 et S2</strong> (S1 mathématiques-physique, S2 SVT), avec d'excellentes notes en SVT, physique-chimie et mathématiques.</li>
+                    <li><strong>Chimie-pharmacie</strong> : la série <strong>F6</strong> (chimie) peut aussi mener vers les sciences pharmaceutiques dans certains parcours.</li>
+                    <li><strong>Sciences infirmières</strong> : accessibles aux séries scientifiques et techniques (avec conditions variables selon les écoles).</li>
+                </ul>
+
+                <h4>Quelques repères de durée</h4>
+                <ul>
+                    <li>Médecine : environ <strong>7 ans</strong> de formation (niveau quasi BAC+7).</li>
+                    <li>Pharmacie : 5 ans. Odontologie : 5 ans.</li>
+                    <li>Licence en sciences infirmières ou soins : 3 ans.</li>
+                </ul>
+
+                <h4>Comment y accéder</h4>
+                <ul>
+                    <li>Obtenir une <strong>très bonne moyenne générale</strong> au bac (visé 14/20 et plus en sciences).</li>
+                    <li>Formuler ses vœux sur Campusen et accepter la proposition attribuée au placement.</li>
+                    <li>Dans la plupart des facultés de santé, l'entrée en spécialité ou les concours se font ensuite au cours des études.</li>
+                </ul>
+
+                <div class="encadre">
+                    <strong>Attention :</strong> les capacités d'accueil des facultés de médecine et de pharmacie sont
+                    très limitées. Une très bonne mention au bac renforce fortement vos chances.
+                </div>
+
+                <h4>Débouchés</h4>
+                <p>Médecin généraliste ou spécialiste, pharmacien d'officine, industrie pharmaceutique, chirurgien-dentiste, infirmier, cadre de santé, santé publique, laboratoires d'analyses.</p>
+            </div>
+            <button type="button" class="lien">Lire la ressource <i class="fa-solid fa-arrow-right"></i></button>
+        </article>
+
+        <article class="carte" data-categorie="conseils">
+            <div class="carte-icone"><i class="fa-solid fa-lightbulb"></i></div>
+            <span class="etiquette">Conseils</span>
+            <h3>Bien choisir après le bac</h3>
+            <p>5 questions à te poser avant de formuler tes vœux, et les erreurs classiques à éviter.</p>
+            <div class="contenu-ressource">
+                <p>Chaque année, le mauvais choix de filière est l'une des principales causes d'échec universitaire. Pour
+                    éviter l'erreur d'aiguillage, pose-toi ces 5 questions <strong>avant</strong> de valider tes vœux.</p>
+
+                <h4>Les 5 questions à se poser</h4>
+                <ul>
+                    <li><strong>Quelles matières j'aime et réussis ?</strong> Ta série est le meilleur indicateur de départ : elle définit tes filières accessibles.</li>
+                    <li><strong>Quelles sont mes notes ?</strong> Une filière très sélective (médecine, grandes écoles) exige de très bons résultats, pas seulement l'envie.</li>
+                    <li><strong>Quelle durée d'études suis-je prêt(e) à faire ?</strong> Licence courte (3 ans), école d'ingénieurs (5 ans), médecine (7 ans) ?</li>
+                    <li><strong>Quels sont les débouchés ?</strong> Regarde les métiers visés et la demande réelle sur le marché de l'emploi sénégalais.</li>
+                    <li><strong>Ce choix me correspond-il vraiment ?</strong> N'imite pas un ami et ne choisis pas « à la mode » : c'est toi qui vas étudier.</li>
+                </ul>
+
+                <h4>Ce qu'il faut absolument savoir</h4>
+                <ul>
+                    <li>Ta <strong>série</strong> détermine les filières que tu peux choisir : sur Campusen, seules les filières compatibles s'affichent.</li>
+                    <li>Classe tes vœux par <strong>ordre réel de préférence</strong> : l'algorithme d'orientation suit ce classement.</li>
+                    <li>Ne remplis pas que le dossier universités : le dossier <strong>ISEP</strong> ouvre des formations professionnelles très insérantes.</li>
+                    <li>Ne passe jamais par un intermédiaire pour déposer ta demande (risque d'annulation).</li>
+                    <li>Garde une trace (capture d'écran) de la validation de ta demande.</li>
+                </ul>
+
+                <div class="encadre">
+                    <strong>Repère :</strong> le système LMD fonctionne par <em>orientation progressive</em> : en L1 tu suis
+                    souvent un socle commun puis tu te spécialises. Renseigne-toi sur la mention et la spécialité prévues en L3.
+                </div>
+            </div>
+            <button type="button" class="lien">Lire la ressource <i class="fa-solid fa-arrow-right"></i></button>
+        </article>
+
+        <article class="carte" data-categorie="parcours">
+            <div class="carte-icone"><i class="fa-solid fa-section"></i></div>
+            <span class="etiquette">Parcours d'admission</span>
+            <h3>Séries scientifiques (S1 à S5)</h3>
+            <p>Ce que chaque série scientifique ouvre concrètement : santé, maths, informatique, techniques et génie.</p>
+            <div class="contenu-ressource">
+                <p>Les séries scientifiques donnent accès au plus grand nombre de filières à l'université. Elles se
+                    regroupent en deux familles : <strong>S1/S2</strong> (sciences fondamentales) et
+                    <strong>S3/S4/S5</strong> (sciences et techniques).</p>
+
+                <h4>Séries S1 et S2 (scientifiques)</h4>
+                <ul>
+                    <li><strong>S1</strong> (mathématiques - physique) : porte vers les mathématiques, l'informatique, la physique-chimie, les écoles d'ingénieurs.</li>
+                    <li><strong>S2</strong> (SVT) : porte vers la biologie, les sciences de la santé (médecine, pharmacie, odontologie), les sciences de l'environnement.</li>
+                    <li>Les deux ouvrent la plupart des filières scientifiques à l'université.</li>
+                </ul>
+
+                <h4>Séries S3, S4, S5 (sciences et techniques)</h4>
+                <ul>
+                    <li>Orientées vers les <strong>sciences et technologies</strong> : génie, informatique, électronique, énergétique, agronomie.</li>
+                    <li>Selon l'établissement, elles donnent accès aux technologies de l'ingénieur, au génie civil/mécanique, à l'informatique.</li>
+                    <li>Bonne préparation pour les écoles d'ingénieurs (souvent par concours).</li>
+                </ul>
+
+                <div class="encadre">
+                    <strong>Conseil :</strong> quelle que soit ta série, un bon niveau en mathématiques et en physique-chimie
+                    est un atout pour toutes les filières scientifiques et techniques.
+                </div>
+
+                <h4>Filières types accessibles</h4>
+                <p>Médecine et santé (S1/S2), mathématiques &amp; informatique, physique-chimie, biologie &amp; SVT, informatique &amp; TIC, génie civil, mécanique, énergétique, électronique, agronomie.</p>
+            </div>
+            <button type="button" class="lien">Lire la ressource <i class="fa-solid fa-arrow-right"></i></button>
+        </article>
+
+        <article class="carte" data-categorie="parcours">
+            <div class="carte-icone"><i class="fa-solid fa-user-graduate"></i></div>
+            <span class="etiquette">Parcours type</span>
+            <h3>De la série L2 vers la gestion : un parcours réaliste</h3>
+            <p>L2 obtenu, goût pour l'économie et la gestion : quelles portes, quelles limites, quels conseils ?</p>
+            <div class="contenu-ressource">
+                <p><em>Parcours illustratif (profil type), pour montrer comment lire ses possibilités.</em></p>
+                <p>Tu as obtenu un bac <strong>L2</strong> (littéraire, avec économie et langues), avec de bonnes notes en
+                    français, en économie et une mention correcte. Tu hésites entre poursuivre en lettres ou t'orienter
+                    vers la gestion.</p>
+
+                <h4>Ce que ta série ouvre</h4>
+                <ul>
+                    <li>Lettres, langues, communication, journalisme, droit et sciences politiques : les filières littéraires « naturelles ».</li>
+                    <li>Certains cursus d'<strong>économie-gestion</strong> sont accessibles selon les établissements, souvent avec une mise à niveau en mathématiques et en comptabilité.</li>
+                    <li>Les filières scientifiques (médecine, maths, génie) ne sont <strong>pas</strong> accessibles avec une série L2 : il faut une série scientifique.</li>
+                </ul>
+
+                <h4>Les conseils dans ce cas</h4>
+                <ul>
+                    <li>Vérifie dans les fiches Campusen quelles filières d'économie-gestion acceptent réellement la série L2.</li>
+                    <li>Prépare-toi à une possible <strong>remise à niveau</strong> en maths pour les filières quantitatives.</li>
+                    <li>Les ISEP et licences professionnelles (tourisme, commerce, secrétariat de direction) sont souvent plus accessibles.</li>
+                    <li>Garde de bons résultats en langues : c'est un atout en gestion, tourisme ou communication.</li>
+                </ul>
+
+                <div class="encadre">
+                    <strong>À retenir :</strong> ta série fixe tes portes d'entrée. En cas de doute, fais le test
+                    d'orientation de Sama Orientation et lis la fiche de chaque filière avant de classer tes vœux.
+                </div>
+            </div>
+            <button type="button" class="lien">Lire la ressource <i class="fa-solid fa-arrow-right"></i></button>
+        </article>
+
+        <article class="carte" data-categorie="fiches">
+            <div class="carte-icone"><i class="fa-solid fa-chart-line"></i></div>
+            <span class="etiquette">Fiches filières</span>
+            <h3>Économie & Gestion (série STEG)</h3>
+            <p>Pour la série STEG et les littéraires : économie, gestion, comptabilité, commerce et tourisme.</p>
+            <div class="contenu-ressource">
+                <p>La série <strong>STEG</strong> (sciences et technologies de l'économie et de la gestion) est la série la
+                    plus adaptée aux filières économiques et de gestion à l'université.</p>
+
+                <h4>Séries compatibles</h4>
+                <ul>
+                    <li><strong>STEG</strong> : filière naturelle pour économie, gestion, comptabilité, finance, commerce, marketing, tourisme-hôtellerie.</li>
+                    <li><strong>L2</strong> (littéraire) et <strong>S1</strong> : accès possible à certains cursus économiques selon les établissements (souvent avec mise à niveau en maths pour le quantitatif).</li>
+                </ul>
+
+                <h4>Quelles notes privilégier</h4>
+                <ul>
+                    <li>Mathématiques et gestion : indispensables pour l'économie et la finance.</li>
+                    <li>Français et expression : importantes pour le droit des affaires et la communication.</li>
+                    <li>Une bonne mention au bac améliore le classement d'orientation vers les UFR d'économie-gestion.</li>
+                </ul>
+
+                <h4>Débouchés</h4>
+                <ul>
+                    <li>Banque, assurarance et microfinance.</li>
+                    <li>Comptabilité, audit, contrôle de gestion.</li>
+                    <li>RH, marketing, commerce et e-commerce.</li>
+                    <li>Tourisme, hôtellerie et événementiel.</li>
+                </ul>
+
+                <div class="encadre">
+                    <strong>Repère :</strong> à l'université, ces filières sont regroupées dans les UFR ou facultés de
+                    sciences économiques et de gestion (SEG). Les licences professionnelles y sont très développées.
+                </div>
+            </div>
+            <button type="button" class="lien">Lire la ressource <i class="fa-solid fa-arrow-right"></i></button>
+        </article>
+
+        <article class="carte" data-categorie="conseils">
+            <div class="carte-icone"><i class="fa-solid fa-file-pen"></i></div>
+            <span class="etiquette">Conseils</span>
+            <h3>Préparer les prérequis</h3>
+            <p>Séries obligatoires, concours, remises à niveau et passerelles : les conditions d'admission à vérifier.</p>
+            <div class="contenu-ressource">
+                <p>Toutes les filières ne sont pas ouvertes à toutes les séries. Avant de formuler un vœu, vérifie les
+                    <strong>prérequis</strong> : la série, les notes exigées et la procédure d'admission (dossier ou concours).</p>
+
+                <h4>Les prérequis liés à la série</h4>
+                <ul>
+                    <li><strong>F6</strong> (chimie) : porte vers la chimie industrielle et certains parcours de sciences pharmaceutiques.</li>
+                    <li><strong>STIDD-E / STIDD-M</strong> : les filières d'ingénierie industrielle (énergie, mécanique) sont leur prolongement naturel.</li>
+                    <li><strong>STEG</strong> : économie-gestion ; <strong>LA / S1A / S2A</strong> : filières franco-arabes et sciences pour S1A/S2A.</li>
+                    <li>Une filière affichée sur Campusen <strong>n'est proposée que si elle est compatible avec ta série</strong>.</li>
+                </ul>
+
+                <h4>Les procédures particulières</h4>
+                <ul>
+                    <li>Certaines écoles et instituts recrutent par <strong>concours, test ou entretien</strong> : elles gardent leurs propres calendriers (hors Campusen).</li>
+                    <li>Les écoles d'ingénieurs et l'ENSup/ENS organisent souvent des concours d'entrée.</li>
+                    <li>Renseigne-toi sur les dates et prépare-toi en avance : dossier, mathématiques, tests de niveau.</li>
+                </ul>
+
+                <h4>Remises à niveau et passerelles</h4>
+                <ul>
+                    <li>Le LMD prévoit des <strong>passerelles</strong> entre filières et entre établissements : on peut se réorienter ou changer d'UFR sous conditions.</li>
+                    <li>Pour passer d'une orientation littéraire vers une filière quantitative, une <strong>mise à niveau</strong> en mathématiques est souvent nécessaire.</li>
+                    <li>Les licences professionnelles et les ISEP acceptent parfois des profils moins « typiques ».</li>
+                </ul>
+
+                <div class="encadre">
+                    <strong>Astuce :</strong> sur Campusen, l'icône d'information située à côté de chaque filière ouvre sa
+                    fiche détaillée (série, conditions, durée). Lis-la systématiquement.
+                </div>
+            </div>
+            <button type="button" class="lien">Lire la ressource <i class="fa-solid fa-arrow-right"></i></button>
+        </article>
+
+        <article class="carte" data-categorie="parcours">
+            <div class="carte-icone"><i class="fa-solid fa-language"></i></div>
+            <span class="etiquette">Parcours d'admission</span>
+            <h3>Franco-arabe (LA, S1A, S2A)</h3>
+            <p>Un parcours bilingue qui ouvre langues, droit, études islamiques et, pour S1A/S2A, les sciences.</p>
+            <div class="contenu-ressource">
+                <p>Les séries franco-arabes assurent un enseignement en <strong>français et en arabe</strong>. Elles
+                    préparent à des filières où le bilinguisme est un vrai atout.</p>
+
+                <h4>Les trois séries</h4>
+                <ul>
+                    <li><strong>LA</strong> : franco-arabe littéraire → langues, lettres, droit, études arabes et islamiques, sciences politiques.</li>
+                    <li><strong>S1A</strong> : franco-arabe scientifique (mathématiques-physique) → mathématiques, informatique, sciences.</li>
+                    <li><strong>S2A</strong> : franco-arabe scientifique (SVT) → biologie, sciences de la vie, agronomie.</li>
+                </ul>
+
+                <h4>Les portes ouvertes</h4>
+                <ul>
+                    <li>Langues et communication : arabe, français, traduction, interprétation, journalisme.</li>
+                    <li>Droit et sciences politiques, études islamiques, médiation et relations internationales.</li>
+                    <li>Pour S1A/S2A : les mêmes filières scientifiques que les séries S1/S2, avec l'atout du bilinguisme.</li>
+                </ul>
+
+                <h4>Conseils</h4>
+                <ul>
+                    <li>Valorise tes notes en langue arabe et en français : ce sont tes atouts principaux.</li>
+                    <li>Pour les métiers de traduction ou de diplomatie, prévois de renforcer une troisième langue (anglais).</li>
+                    <li>Vérifie la compatibilité exacte de ta série dans les fiches Campusen avant de choisir.</li>
+                </ul>
+
+                <div class="encadre">
+                    <strong>À noter :</strong> le bilinguisme franco-arabe est très recherché dans l'enseignement, la
+                    traduction, les banques islamiques et les organisations internationales.
+                </div>
+            </div>
+            <button type="button" class="lien">Lire la ressource <i class="fa-solid fa-arrow-right"></i></button>
+        </article>
+
+        <article class="carte" data-categorie="parcours">
+            <div class="carte-icone"><i class="fa-solid fa-gears"></i></div>
+            <span class="etiquette">Parcours type</span>
+            <h3>STIDD-M vers le génie industriel : un parcours réaliste</h3>
+            <p>Bac STIDD (option Mécanique), fort en sciences techniques : comment viser les écoles d'ingénieurs.</p>
+            <div class="contenu-ressource">
+                <p><em>Parcours illustratif (profil type), pour montrer comment lire ses possibilités.</em></p>
+                <p>Tu as obtenu un bac <strong>STIDD</strong> (sciences et technologies de l'industrie et du développement
+                    durable), option <strong>Mécanique</strong>, avec de bonnes notes en sciences de l'ingénieur, physique
+                    et mathématiques, et une mention au bac.</p>
+
+                <h4>Ce que ta série ouvre</h4>
+                <ul>
+                    <li>Génie mécanique, maintenance industrielle, énergétique, électronique et automatismes.</li>
+                    <li>Génie civil et BTP (selon les options et établissements).</li>
+                    <li>Informatique et TIC : possible selon l'offre et tes notes.</li>
+                </ul>
+
+                <h4>Comment viser les écoles d'ingénieurs</h4>
+                <ul>
+                    <li>Prépare-toi aux <strong>concours</strong> et tests d'entrée des grandes écoles : maths et physique sont décisives.</li>
+                    <li>Une très bonne mention au bac (Assez-bien, Bien, Très bien) améliore nettement ton classement et tes chances.</li>
+                    <li>En option : passer par une licence professionnelle ou un ISEP pour rejoindre ensuite un cycle ingénieur par passerelle.</li>
+                </ul>
+
+                <h4>Débouchés</h4>
+                <p>Ingénieur mécanique, responsable de maintenance industrielle, technicien supérieur en énergie, automobile, agro-industrie, bureau d'études.</p>
+
+                <div class="encadre">
+                    <strong>À retenir :</strong> pour une série technique, le niveau en sciences fondamentales (maths,
+                    physique) reste la clé des concours d'ingénieurs.
+                </div>
+            </div>
+            <button type="button" class="lien">Lire la ressource <i class="fa-solid fa-arrow-right"></i></button>
+        </article>
+    </section>
+
+    <section class="inscription">
+        <h2>Encore perdu ? Fais le test d'orientation</h2>
+        <p>Réponds à quelques questions sur tes notes et ta série pour recevoir des filières qui te correspondent.</p>
+        <a href="test.html" class="bouton">Commencer le test <i class="fa-solid fa-arrow-right"></i></a>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grille">
+            <div class="footer-marque">
+                <a href="acceuil.html" class="footer-logo">
+                    <i class="fa-regular fa-compass"></i> SAMA ORIENTATION
+                </a>
+                <p>Votre guide pour trouver la voie professionnelle qui vous correspond.</p>
+                <div class="footer-reseaux">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-colonne">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="acceuil.html">Accueil</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                    <li><a href="filiere.html">Filières</a></li>
+                    <li><a href="test.html">Test d'orientation</a></li>
+                    <li><a href="ressources.html">Ressources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-colonne">
+                <h3>Ressources</h3>
+                <ul>
+                    <li><a href="ressources.html">Plateforme Campusen</a></li>
+                    <li><a href="ressources.html">Système LMD</a></li>
+                    <li><a href="ressources.html">Fiches filières</a></li>
+                    <li><a href="test.html">Test d'orientation</a></li>
+                </ul>
+            </div>
+            <div class="footer-colonne footer-contact">
+                <h3>Contact</h3>
+                <ul>
+                    <li><i class="fa-regular fa-envelope"></i> contact@sama-orientation.sn</li>
+                    <li><i class="fa-solid fa-phone"></i> +221 33 000 00 00</li>
+                    <li><i class="fa-solid fa-location-dot"></i> Sénégal, Dakar</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bas">
+            <p>© 2026 Sama Orientation. Tous droits réservés.</p>
+            <p class="footer-liens"><a href="#">Confidentialité</a> &middot; <a href="#">Conditions</a></p>
+        </div>
+    </footer>
+
+    <div class="modal" id="modalRessource" hidden>
+        <div class="modal-fond"></div>
+        <div class="modal-cadre" role="dialog" aria-modal="true" aria-labelledby="modalTitre">
+            <button type="button" class="modal-fermer" id="modalFermer" aria-label="Fermer">&times;</button>
+            <div class="modal-contenu" id="modalContenu"></div>
+        </div>
+    </div>
+
+    <script src="ressources.js"></script>
+    <script src="theme.js"></script>
+</body>
+
+</html>

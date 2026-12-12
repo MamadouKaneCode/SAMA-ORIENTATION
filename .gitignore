@@ -1,0 +1,7 @@
+node_modules/
+server/sama-orientation.db
+server/sama-orientation.db-wal
+server/sama-orientation.db-shm
+.env
+*.log
+.DS_Store

@@ -1,0 +1,396 @@
+:root {
+    --bleu: #2563eb;
+    --bleu-fonce: #1e3a8a;
+    --bleu-clair: #74c0fc;
+    --encre: #0f172a;
+    --gris: #64748b;
+    --fond: #f8fafc;
+    --max: 1160px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--encre);
+    background: #fff;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+    overflow-wrap: break-word;
+}
+
+/* --------------------------------- HERO --------------------------------- */
+.entete {
+    background: linear-gradient(135deg, var(--bleu-fonce), var(--bleu));
+    color: #fff;
+    text-align: center;
+    padding: 180px 24px 100px;
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 100px;
+    padding: 8px 22px;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.entete h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.15;
+    margin: 20px 0 18px;
+    letter-spacing: -0.5px;
+}
+
+.entete em {
+    color: #fff;
+    font-style: normal;
+    box-shadow: inset 0 -12px 0 rgba(116, 192, 252, 0.4);
+}
+
+.entete > p {
+    max-width: 660px;
+    margin: 0 auto;
+    font-size: clamp(1rem, 1.5vw, 1.075rem);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* ------------------------------- SECTIONS ------------------------------- */
+.section {
+    width: 100%;
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 80px 24px;
+}
+
+.titre-section {
+    max-width: 720px;
+    margin: 0 auto 44px;
+    text-align: center;
+}
+
+.badge-clair {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--bleu);
+    background: rgba(37, 99, 235, 0.1);
+    border-radius: 100px;
+    padding: 6px 16px;
+    margin-bottom: 12px;
+}
+
+.titre-section h2 {
+    font-size: clamp(1.6rem, 3vw, 2.15rem);
+    margin: 0;
+}
+
+/* -------------------------------- MISSION -------------------------------- */
+.mission {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: 64px;
+    align-items: center;
+}
+
+.mission-texte .badge-clair {
+    margin-bottom: 14px;
+}
+
+.mission-texte h2 {
+    font-size: clamp(1.6rem, 3vw, 2.15rem);
+    line-height: 1.2;
+    margin: 0 0 16px;
+}
+
+.mission-texte p {
+    margin: 0 0 14px;
+    color: var(--gris);
+    font-size: 15.5px;
+    line-height: 1.75;
+}
+
+.mission-texte p:last-child {
+    margin-bottom: 0;
+}
+
+.valeurs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.valeur {
+    display: flex;
+    gap: 14px;
+    background: var(--fond);
+    border: 1px solid rgba(59, 130, 246, 0.18);
+    border-radius: 16px;
+    padding: 22px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.valeur:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px rgba(3, 32, 220, 0.12);
+}
+
+.valeur-icone {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: rgba(37, 99, 235, 0.1);
+    color: var(--bleu);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+}
+
+.valeur h4 {
+    margin: 0 0 4px;
+    font-size: 15.5px;
+}
+
+.valeur p {
+    margin: 0;
+    color: var(--gris);
+    font-size: 13.5px;
+    line-height: 1.55;
+}
+
+/* ------------------------------ STATISTIQUES ----------------------------- */
+.bande-stats {
+    background: linear-gradient(135deg, var(--bleu-fonce), var(--bleu));
+    color: #fff;
+    padding: 0 24px;
+}
+
+.bande-stats-grille {
+    max-width: var(--max);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.stat {
+    text-align: center;
+    padding: 56px 20px;
+}
+
+.stat h3 {
+    margin: 0 0 6px;
+    font-size: clamp(2.2rem, 4vw, 3rem);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 400;
+    color: var(--bleu-clair);
+}
+
+.stat p {
+    margin: 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+/* --------------------------------- ÉTAPES -------------------------------- */
+.grille-etapes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.etape {
+    position: relative;
+    text-align: center;
+    background: var(--fond);
+    border: 1px solid rgba(59, 130, 246, 0.18);
+    border-radius: 18px;
+    padding: 34px 26px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.etape:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px rgba(3, 32, 220, 0.12);
+}
+
+.numero {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1;
+    color: rgba(37, 99, 235, 0.14);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.etape-icone {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 16px;
+    border-radius: 16px;
+    background: var(--bleu);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.etape h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.etape p {
+    margin: 0;
+    color: var(--gris);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =============================== RESPONSIVE =============================== */
+@media (min-width: 1440px) {
+    .section {
+        max-width: 1240px;
+    }
+
+    .bande-stats-grille {
+        max-width: 1192px;
+    }
+
+    .mission {
+        gap: 80px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .section {
+        padding: 68px 22px;
+    }
+
+    .bande-stats {
+        padding: 0 22px;
+    }
+
+    .mission {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .mission-texte p {
+        max-width: 760px;
+    }
+
+    .valeurs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .grille-etapes {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .entete {
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-bottom: 60px;
+    }
+
+    .badge {
+        padding: 7px 16px;
+        font-size: 11.5px;
+        letter-spacing: 2px;
+    }
+
+    .section {
+        padding: 52px 16px;
+    }
+
+    .bande-stats {
+        padding: 0 16px;
+    }
+
+    .titre-section {
+        margin-bottom: 32px;
+    }
+
+    .valeurs {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .valeur {
+        padding: 18px 16px;
+    }
+
+    .bande-stats-grille {
+        grid-template-columns: 1fr;
+    }
+
+    .stat {
+        padding: 28px 14px;
+    }
+
+    .etape {
+        padding: 28px 18px;
+    }
+
+    .numero {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 420px) {
+    .entete h1 {
+        font-size: 26px;
+    }
+
+    .entete > p,
+    .mission-texte p {
+        font-size: 15px;
+    }
+
+    .valeur {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .etape-icone {
+        width: 52px;
+        height: 52px;
+        font-size: 21px;
+    }
+
+    .etape h3 {
+        font-size: 17px;
+    }
+}

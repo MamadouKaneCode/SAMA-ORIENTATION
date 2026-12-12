@@ -1,0 +1,20 @@
+{
+  "name": "sama-orientation",
+  "version": "1.0.0",
+  "description": "Sama Orientation - plateforme SaaS d'orientation pour les étudiants sénégalais",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "orientation",
+    "education",
+    "senegal",
+    "saas"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

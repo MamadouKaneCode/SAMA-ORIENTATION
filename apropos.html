@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À Propos - SAMA ORIENTATION</title>
+    <link rel="stylesheet" href="apropos.css">
+    <link rel="stylesheet" href="nav-footer.css">
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('theme') === 'dark') {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) { }
+        })();
+    </script>
+</head>
+
+<body>
+    <nav class="site-nav">
+        <a href="acceuil.html" class="nav-logo">
+            <i class="fa-regular fa-compass"></i>
+            <span>SAMA <strong>ORIENTATION</strong></span>
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+        <label for="nav-toggle" class="nav-burger" aria-label="Ouvrir le menu"><i class="fa-solid fa-bars"></i></label>
+        <ul class="nav-liens">
+            <li><a href="acceuil.html">Accueil</a></li>
+            <li><a href="apropos.html" aria-current="page">À propos</a></li>
+            <li><a href="filiere.html">Filières</a></li>
+            <li><a href="ressources.html">Ressources</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="test.html" class="nav-cta">Faire le test</a></li>
+        </ul>
+        <button type="button" class="theme-toggle" aria-label="Activer le mode sombre" title="Mode sombre" aria-pressed="false">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+            <i class="fa-solid fa-sun" aria-hidden="true"></i>
+        </button>
+    </nav>
+
+    <header class="entete">
+        <span class="badge">À PROPOS</span>
+        <h1>Orienter chaque jeune<br>vers <em>son chemin</em></h1>
+        <p>Sama Orientation est une plateforme conçue pour aider les étudiants sénégalais à découvrir leurs possibilités,
+            comprendre les filières et construire leur avenir avec confiance.</p>
+    </header>
+
+    <section class="section mission">
+        <div class="mission-texte">
+            <span class="badge-clair">NOTRE MISSION</span>
+            <h2>Rendre l'orientation accessible à tous</h2>
+            <p>Au Sénégal, des milliers de jeunes terminent leur baccalauréat sans savoir quelle direction prendre. Le manque
+                d'information, de conseil personnalisé et d'outils adaptés les freine dans leur avenir.</p>
+            <p>Sama Orientation est né de ce constat. Notre objectif : offrir à chaque élève et étudiant un espace fiable,
+                clair et gratuit pour explorer ses options et prendre une décision éclairée.</p>
+        </div>
+
+        <div class="valeurs">
+            <article class="valeur">
+                <div class="valeur-icone"><i class="fa-solid fa-bullseye"></i></div>
+                <div>
+                    <h4>Orientation éclairée</h4>
+                    <p>Des informations vérifiées sur chaque filière, ses débouchés et ses exigences.</p>
+                </div>
+            </article>
+            <article class="valeur">
+                <div class="valeur-icone"><i class="fa-solid fa-earth-africa"></i></div>
+                <div>
+                    <h4>Accessibilité pour tous</h4>
+                    <p>Un outil gratuit, disponible partout, pensé pour la réalité sénégalaise.</p>
+                </div>
+            </article>
+            <article class="valeur">
+                <div class="valeur-icone"><i class="fa-solid fa-handshake"></i></div>
+                <div>
+                    <h4>Proximité avec les jeunes</h4>
+                    <p>Un langage simple, des exemples concrets, une interface intuitive.</p>
+                </div>
+            </article>
+            <article class="valeur">
+                <div class="valeur-icone"><i class="fa-solid fa-scale-balanced"></i></div>
+                <div>
+                    <h4>Égalité des chances</h4>
+                    <p>Peu importe ta région ou ton lycée, tu mérites les mêmes opportunités.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="bande-stats">
+        <div class="bande-stats-grille">
+            <div class="stat">
+                <h3>120+</h3>
+                <p>Filières référencées</p>
+            </div>
+            <div class="stat">
+                <h3>1000+</h3>
+                <p>Étudiants accompagnés</p>
+            </div>
+            <div class="stat">
+                <h3>100%</h3>
+                <p>Gratuit & accessible</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section etapes">
+        <div class="titre-section">
+            <span class="badge-clair">COMMENT ÇA MARCHE</span>
+            <h2>Votre orientation en 3 étapes</h2>
+        </div>
+        <div class="grille-etapes">
+            <article class="etape">
+                <div class="numero">1</div>
+                <div class="etape-icone"><i class="fa-solid fa-clipboard-question"></i></div>
+                <h3>Faites le test</h3>
+                <p>Renseignez votre série et vos notes en matières scientifiques et littéraires.</p>
+            </article>
+            <article class="etape">
+                <div class="numero">2</div>
+                <div class="etape-icone"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <h3>Recevez vos recommandations</h3>
+                <p>Notre moteur de recommandation propose les filières les plus adaptées à votre profil.</p>
+            </article>
+            <article class="etape">
+                <div class="numero">3</div>
+                <div class="etape-icone"><i class="fa-solid fa-route"></i></div>
+                <h3>Faites un choix éclairé</h3>
+                <p>Comparez les filières, leurs débouchés et préparez sereinement votre avenir.</p>
+            </article>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grille">
+            <div class="footer-marque">
+                <a href="acceuil.html" class="footer-logo">
+                    <i class="fa-regular fa-compass"></i> SAMA ORIENTATION
+                </a>
+                <p>Votre guide pour trouver la voie professionnelle qui vous correspond.</p>
+                <div class="footer-reseaux">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-colonne">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="acceuil.html">Accueil</a></li>
+                    <li><a href="apropos.html">À propos</a></li>
+                    <li><a href="filiere.html">Filières</a></li>
+                    <li><a href="test.html">Test d'orientation</a></li>
+                    <li><a href="ressources.html">Ressources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-colonne">
+                <h3>Ressources</h3>
+                <ul>
+                    <li><a href="ressources.html">Plateforme Campusen</a></li>
+                    <li><a href="ressources.html">Système LMD</a></li>
+                    <li><a href="ressources.html">Fiches filières</a></li>
+                    <li><a href="test.html">Test d'orientation</a></li>
+                </ul>
+            </div>
+            <div class="footer-colonne footer-contact">
+                <h3>Contact</h3>
+                <ul>
+                    <li><i class="fa-regular fa-envelope"></i> contact@sama-orientation.sn</li>
+                    <li><i class="fa-solid fa-phone"></i> +221 33 000 00 00</li>
+                    <li><i class="fa-solid fa-location-dot"></i> Sénégal, Dakar</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bas">
+            <p>© 2026 Sama Orientation. Tous droits réservés.</p>
+            <p class="footer-liens"><a href="#">Confidentialité</a> &middot; <a href="#">Conditions</a></p>
+        </div>
+    </footer>
+
+    <script src="theme.js"></script>
+</body>
+
+</html>
